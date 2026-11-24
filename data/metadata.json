@@ -1,10 +1,10 @@
 {
-  "data_atualizacao": "2026-11-23T22:19:38.748367",
-  "data_ini": "2023-11-24",
-  "data_fim": "2026-11-23",
+  "data_atualizacao": "2026-11-24T20:57:38.359574",
+  "data_ini": "2023-11-25",
+  "data_fim": "2026-11-24",
   "anos_historico": 3,
   "n_fundos": 15,
-  "n_dias": 751,
+  "n_dias": 750,
   "ultima_cota": "2026-11-19",
   "fundos": [
     "Squadra Long Biased FIF Cotas FIA",
