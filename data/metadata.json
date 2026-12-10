@@ -1,11 +1,11 @@
 {
-  "data_atualizacao": "2026-12-08T22:10:13.965088",
-  "data_ini": "2023-12-09",
-  "data_fim": "2026-12-08",
+  "data_atualizacao": "2026-12-10T01:12:43.684268",
+  "data_ini": "2023-12-11",
+  "data_fim": "2026-12-10",
   "anos_historico": 3,
   "n_fundos": 15,
-  "n_dias": 750,
-  "ultima_cota": "2026-12-04",
+  "n_dias": 751,
+  "ultima_cota": "2026-12-07",
   "fundos": [
     "Squadra Long Biased FIF Cotas FIA",
     "Real Investor FIC FIF Ações RL",
